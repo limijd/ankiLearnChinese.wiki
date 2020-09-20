@@ -13,6 +13,11 @@ pyyaml
 anki
 texttable
 ```
+### Install ankiLearnChinese 
+
+```
+git clone https://github.com/limijd/ankiLearnChinese.git
+```
 
 ### Register google cloud text-to-speech service 
 
