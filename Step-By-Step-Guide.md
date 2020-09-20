@@ -14,9 +14,12 @@ anki
 texttable
 ```
 
-### register google cloud text-to-speech service
+### Register google cloud text-to-speech service 
 
-The free TTS quota is pretty high. For general personal use, it's almost free.
+The Google free TTS quota is pretty high. For general personal use, it's almost free. You can also choose Amazon Polly, Microsoft TTS instead. 
+
+TTS is optional but it's highly recommended.
+
 
 ### Register ANKI account, install ANKI desktop application
 
