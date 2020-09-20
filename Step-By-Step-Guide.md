@@ -4,7 +4,7 @@ You don't need to read "Building material" section if you do not build material 
 
 ## Environment requirement
 
-* python3 with below pip-packages: 
+### python3 with below pip-packages: 
 
 ```
 google-cloud-texttospeech
@@ -13,5 +13,9 @@ pyyaml
 anki
 texttable
 ```
+### ANKI account, ANKI desktop application
+
+Please register an account and download the desktop application from https://ankiweb.net/
+Mobile application is optional.
  
 # Import and use ANKI
