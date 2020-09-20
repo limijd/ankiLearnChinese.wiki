@@ -13,11 +13,6 @@ pyyaml
 anki
 texttable
 ```
-### Install ankiLearnChinese 
-
-```
-git clone https://github.com/limijd/ankiLearnChinese.git
-```
 
 ### Register google cloud text-to-speech service 
 
@@ -32,6 +27,13 @@ Please register an account and download the desktop application from https://ank
 <br>
 Mobile application is optional.
 
+### Install and configure **ankiLearnChinese** 
+
+```
+git clone https://github.com/limijd/ankiLearnChinese.git
+```
+
+modify "Config.yaml" (reference: https://github.com/limijd/ankiLearnChinese/blob/master/Config.yaml) 
 
 ### Convert RAW material to TLM Model 
 
