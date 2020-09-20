@@ -16,6 +16,7 @@ texttable
 ### ANKI account, ANKI desktop application
 
 Please register an account and download the desktop application from https://ankiweb.net/
+<br>
 Mobile application is optional.
  
 # Import and use ANKI
