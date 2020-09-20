@@ -110,7 +110,7 @@ Screenthots
 
 Deck:
 
-![deck](https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_deck.png?raw=true)
+![deck](https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_deck.png?raw=true | width=620x1100)
 
 Read story by TTS:
 
