@@ -31,6 +31,8 @@ Mobile application is optional.
 
 tlm_note_word:
 
+![tlm_nt_word](https://github.com/limijd/ankiLearnChinese/blob/master/misc/tlm_nt_word.png?raw=true)
+
 tlm_note_article:
 
 tlm_note_clozes:
