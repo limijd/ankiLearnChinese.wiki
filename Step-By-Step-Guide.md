@@ -110,16 +110,16 @@ Screenthots
 
 Deck:
 
-<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_deck.png" alt="deck" width="620" height="1100"></img>
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_deck.png" alt="deck" width="400" height="600"></img>
 
 Read story by TTS:
 
-![read tts](https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_story.png?raw=true)
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_story.png" alt="read store" width="400" height="600"></img>
 
 Read word card:
 
-![read word]( https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_word.png?raw=true)
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_word.png" alt="read word" width="400" height="600"></img>
 
 Write word card:
 
-![write word](https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_write_word.png?raw=true)
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_write_word.png" alt="write word" width="400" height="600"></img>
