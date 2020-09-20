@@ -48,7 +48,7 @@ Now please use "alc.py" to build ANKI from tlm_sunyaer.yaml
 
 See screenshot: https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/alc_screenshot.png
 
-Three files will be produced by alc.py, these are notes files need to be imported to ANKI.
+Three files will be produced by "alc.py", _**these are notes files need to be imported to ANKI.**_
 
 ```
 tlm_sunyaer.anki.import.txt  => for words
@@ -63,5 +63,4 @@ https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/tlm_sunyae
 https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/tlm_sunyaer.anki.import.clozes.txt
 
 
- 
-# Import and use ANKI
+ # Import and use ANKI
