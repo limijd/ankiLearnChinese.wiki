@@ -33,7 +33,7 @@ Mobile application is optional.
 git clone https://github.com/limijd/ankiLearnChinese.git
 ```
 
-modify "Config.yaml" (reference: https://github.com/limijd/ankiLearnChinese/blob/master/Config.yaml) 
+Then modify "Config.yaml" to fit your enviroment (see: https://github.com/limijd/ankiLearnChinese/blob/master/Config.yaml) 
 
 ### Convert RAW material to TLM Model 
 
