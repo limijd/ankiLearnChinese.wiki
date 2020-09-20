@@ -31,5 +31,8 @@ Mobile application is optional.
 ### Convert RAW material to TLM Model 
 
 You can directly process raw material if it's in text format. However, TLM model is always recommended because it's going to be a format that can fully structurize the original learning material. It supports more different ANKI notes/cards to help your learn.
+
+For example, for an text in 人教版语文二年级：https://github.com/limijd/ankiLearnChinese/blob/master/misc/SunYaEr.png
+The TLM model will be: https://github.com/limijd/ankiLearnChinese/blob/master/misc/tlm_sunyaer.yaml
  
 # Import and use ANKI
