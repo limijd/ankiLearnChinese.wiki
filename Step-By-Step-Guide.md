@@ -27,6 +27,14 @@ Please register an account and download the desktop application from https://ank
 <br>
 Mobile application is optional.
 
+### Create ANKI note types
+
+tlm_note_word:
+
+tlm_note_article:
+
+tlm_note_clozes:
+
 ### Convert RAW material to TLM Model 
 
 You can directly process raw material if it's in text format. However, TLM model is always recommended because it's going to be a format that can fully structurize the original learning material. It supports more different ANKI notes/cards to help your learn.
