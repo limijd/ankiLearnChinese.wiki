@@ -110,7 +110,7 @@ Imported notes can be put into any deck, but the selected note type and import f
 
 ### Deck:
 
-<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_deck.png" alt="deck" width="300" height="533" style="border:5px balck"></img>
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_deck.png" alt="deck" width="300" height="533"></img>
 
 ### Read story by TTS:
 
