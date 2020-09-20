@@ -106,3 +106,20 @@ Imported notes can be put into any deck, but the selected note type and import f
 
 # Learn in ANKI
 
+Screenthots
+
+Deck:
+
+![deck](https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_deck.png?raw=true)
+
+Read story by TTS:
+
+![read tts](https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_story.png?raw=true)
+
+Read word card:
+
+![read word]( https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_word.png?raw=true)
+
+Write word card:
+
+![write word](https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_write_word.png?raw=true)
