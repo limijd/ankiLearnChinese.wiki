@@ -4,8 +4,8 @@ You don't need to read "Building material" section if you do not build material 
 
 ## Environment requirement
 
-python3
-pip-packages: 
+* python3 with below pip-packages: 
+
 ```
 google-cloud-texttospeech
 jieba
