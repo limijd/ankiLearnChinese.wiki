@@ -62,5 +62,12 @@ https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/tlm_sunyae
 https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/tlm_sunyaer.anki.import.articles.txt
 https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/tlm_sunyaer.anki.import.clozes.txt
 
+# Import and use ANKI
 
- # Import and use ANKI
+## Prepare for importing 
+
+All note types need to be present before importing any notes built from TLM model. This can be easily done by just importing below example deck.
+
+https://github.com/limijd/ankiLearnChinese/blob/master/misc/tlm_example_deck.apkg
+
+Save this file to local disc and using ANKI desktop application to import this deck. Then all current three needed note types (_**tlm_nt_word**_, _**tlm_nt_article**_, _**tlm_nt_cloze**_) will be automatically constructed.
