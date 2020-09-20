@@ -27,15 +27,6 @@ Please register an account and download the desktop application from https://ank
 <br>
 Mobile application is optional.
 
-### Create ANKI note types
-
-tlm_note_word:
-
-![tlm_nt_word](https://github.com/limijd/ankiLearnChinese/blob/master/misc/tlm_nt_word.png?raw=true)
-
-tlm_note_article:
-
-tlm_note_clozes:
 
 ### Convert RAW material to TLM Model 
 
