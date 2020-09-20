@@ -70,4 +70,8 @@ All note types need to be present before importing any notes built from TLM mode
 
 https://github.com/limijd/ankiLearnChinese/blob/master/misc/tlm_example_deck.apkg
 
-Save this file to local disc and using ANKI desktop application to import this deck. Then all current three needed note types (_**tlm_nt_word**_, _**tlm_nt_article**_, _**tlm_nt_cloze**_) will be automatically constructed.
+Save this file to local disc and using ANKI desktop application to import this deck. Then all current three needed note types (_**tlm_nt_word**_, _**tlm_nt_article**_, _**tlm_nt_cloze**_) will be automatically constructed. Card types will also be constructed at same time.
+
+## Import the words/articles/questions
+
+![import words](https://github.com/limijd/ankiLearnChinese/blob/master/misc/import_words.png?raw=true)
