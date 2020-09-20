@@ -42,6 +42,8 @@ You can directly process raw material if it's in text format. However, TLM model
 For example, for a text in 人教版语文二年级：https://github.com/limijd/ankiLearnChinese/blob/master/misc/SunYaEr.png
 The TLM model will be: https://github.com/limijd/ankiLearnChinese/blob/master/misc/tlm_sunyaer.yaml
 
+![TLM Example]( https://github.com/limijd/ankiLearnChinese/blob/master/misc/tlm_sunyaer.yaml)
+
 Now please use "alc.py" to build ANKI from tlm_sunyaer.yaml 
 
 `alc.py -iyt tlm_sunyaer.yaml`
