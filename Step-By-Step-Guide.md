@@ -65,7 +65,9 @@ Now please use "alc.py" to build ANKI from tlm_sunyaer.yaml
 
 `alc.py -iyt tlm_sunyaer.yaml`
 
-See screenshot: https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/alc_screenshot.png
+See screenshot: 
+
+![alc_screenshot](https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/alc_screenshot.png)
 
 Three files will be produced by "alc.py", _**these are notes files need to be imported to ANKI.**_
 
