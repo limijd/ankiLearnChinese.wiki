@@ -41,5 +41,27 @@ You can directly process raw material if it's in text format. However, TLM model
 
 For example, for a text in 人教版语文二年级：https://github.com/limijd/ankiLearnChinese/blob/master/misc/SunYaEr.png
 The TLM model will be: https://github.com/limijd/ankiLearnChinese/blob/master/misc/tlm_sunyaer.yaml
+
+Now please use "alc.py" to build ANKI from tlm_sunyaer.yaml 
+
+`alc.py -iyt tlm_sunyaer.yaml`
+
+See screenshot: https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/alc_screenshot.png
+
+Three files will be produced by alc.py, these are notes files need to be imported to ANKI.
+
+```
+tlm_sunyaer.anki.import.txt  => for words
+tlm_sunyaer.anki.import.articles.txt => =for articles
+tlm_sunyaer.anki.import.clozes.txt => for questions/clozes
+
+```
+See: 
+
+https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/tlm_sunyaer.anki.import.txt
+https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/tlm_sunyaer.anki.import.articles.txt
+https://raw.githubusercontent.com/limijd/ankiLearnChinese/master/misc/tlm_sunyaer.anki.import.clozes.txt
+
+
  
 # Import and use ANKI
