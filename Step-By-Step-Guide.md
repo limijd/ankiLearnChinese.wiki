@@ -110,16 +110,16 @@ Imported notes can be put into any deck, but the selected note type and import f
 
 ### Deck:
 
-<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_deck.png" alt="deck" width="400" height="700"></img>
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_deck.png" alt="deck" width="300" height="533"></img>
 
 ### Read story by TTS:
 
-<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_story.png" alt="read store" width="400" height="700"></img>
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_story.png" alt="read store" width="300" height="533"></img>
 
 ### Read word card:
 
-<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_word.png" alt="read word" width="400" height="700"></img>
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_word.png" alt="read word" width="300" height="533"></img>
 
 ### Write word card:
 
-<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_write_word.png" alt="write word" width="400" height="700"></img>
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_write_word.png" alt="write word" width="300" height="533"></img>
