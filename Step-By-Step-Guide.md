@@ -102,3 +102,7 @@ Please carefully select "Type" for note type , and "deck" for the destination. P
 Imported notes can be put into any deck, but the selected note type and import file need to match.
 
 ![import words](https://github.com/limijd/ankiLearnChinese/blob/master/misc/import_words.png?raw=true)
+
+
+# Learn in ANKI
+
