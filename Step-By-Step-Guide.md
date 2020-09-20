@@ -1,6 +1,6 @@
 # Building material 
 
-You don't need to read this **"Building material"** section if you do not build material by yourself. Most likely you will download exported ANKI packages or raw text files which are ready to be imported by ANKI. Please go directly to next section: Import and use ANKI.
+You don't need to read this **"Building material"** section if you do not build material by yourself. Most likely you will download exported ANKI packages or raw text files which are ready to be imported by ANKI. Please go directly to next section: **Import and use ANKI.**
 
 ## Environment requirement
 
