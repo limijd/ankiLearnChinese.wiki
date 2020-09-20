@@ -114,12 +114,12 @@ Deck:
 
 Read story by TTS:
 
-<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_story.png" alt="read store" width="400" height="533"></img>
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_story.png" alt="read store" width="400" height="700"></img>
 
 Read word card:
 
-<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_word.png" alt="read word" width="400" height="533"></img>
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_read_word.png" alt="read word" width="400" height="700"></img>
 
 Write word card:
 
-<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_write_word.png" alt="write word" width="400" height="533"></img>
+<img src="https://github.com/limijd/ankiLearnChinese/blob/master/misc/example_write_word.png" alt="write word" width="400" height="700"></img>
