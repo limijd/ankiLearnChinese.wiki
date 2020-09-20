@@ -74,4 +74,10 @@ Save this file to local disc and using ANKI desktop application to import this d
 
 ## Import the words/articles/questions
 
+Now as the final step, in ANKI app, just import "tlm_sunyaer.anki.import.txt" for words, "tlm_sunyaer.anki.import.articles.txt" for articles, "tlm_sunyaer.anki.import.clozes" for questions/clozes.
+
+Please carefully select "Type" for note type , and "deck" for the destination. Please always check "Allow HTML in fields".
+
+Imported notes can be put into any deck, but the selected note type and import file need to match.
+
 ![import words](https://github.com/limijd/ankiLearnChinese/blob/master/misc/import_words.png?raw=true)
